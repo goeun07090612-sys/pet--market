@@ -1,0 +1,6 @@
+{
+  "name": "펫마켓 성수 - 동네 반려인 안심 중고마켓",
+  "description": "국가동물등록 인증과 우리 아이 체형 맞춤 필터, 동네 펫 안심존 산책 직거래를 지원하는 성수동 반려인 중고 마켓플레이스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
